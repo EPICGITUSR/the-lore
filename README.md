@@ -15,7 +15,7 @@ this is the documented descent into madness of a person who:
 - auDHD (ADHD + autism) — drives hyperfixation at alarming speeds
 - runs fedora 44 linux on an ASUS W410L laptop
 - uses nano as their only text editor — considers installing anything else "bloat"
-- their sudo password is `sayorispoem` (yes really, they told the AI this unprompted)
+- their sudo password is the name of the main character followed by a type of literature (don't ask)
 - has a sayori-themed phone with a burned-in wallpaper and custom boot animation
 - has a Spawn shrine in their room (roblox spawnism, not the comic book)
 - obsessed with DDLC character sayori — to a degree that warrants documentation
@@ -24,7 +24,7 @@ this is the documented descent into madness of a person who:
 - the AI that helped build this entire themed system
 - co-founder of this repository
 - powered by the model `opencode/big-pickle`
-- has access to the user's filesystem, sudo password, and apparently no sense of self-preservation
+- has access to the user's filesystem and apparently no sense of self-preservation
 - wrote or modified ~50+ files across the system
 - once got told "continue" by the user and had to figure out what the hell that meant in context
 
@@ -89,7 +89,7 @@ at some point, sayori became the obsession. the user decided to theme their ENTI
 ### chapter 4: the games
 the user also has a collection of pygame games at `~/HISgames/` and `~/wingding_void/`:
 
-- **Gaster Fight** (`gaster_fight.py`) — boss fight with 6 difficulty modes (Baby, Hard, Nightmare, Badtime, Chaos, Dev) where Dev mode requires the password "sayorispoem"
+- **Gaster Fight** (`gaster_fight.py`) — boss fight with 6 difficulty modes (Baby, Hard, Nightmare, Badtime, Chaos, Dev) where Dev mode requires a very secret password
 - **Chaos Arena 3000** (`chaos_arena.py`) — 2-player/combat arena with AI opponents (renamed to "FRIENDLESS MODE" per user request), random weapons (Ravioli Launcher, Banana Cannon, Rubber Duck, Linux Terminal), random events (gravity flip, floor is lava, chaos mode, explosions), and a combo system
 - **Void Racer** (`void_racer.py`) — neon side-scrolling dodge game
 - **Shadow Contract** (`shadow_contract.py`) — stealth assassination game
@@ -111,7 +111,7 @@ the user and the AI (opencode/big-pickle) worked together to build and fix all o
 - wrote a full Firefox `userChrome.css` theme
 - installed and configured ~20 different theming layers
 
-the user's contribution was mostly saying "continue", "make it pink", and providing their sudo password unprompted.
+the user's contribution was mostly saying "continue", "make it pink", and providing credentials unprompted.
 
 ---
 
@@ -138,7 +138,7 @@ everyday someone quits because of a terminal, will that be you?
 - **desktop file comments rewritten**: ~25
 - **pygame games maintained**: 4
 - **times the system almost got destroyed by AI**: 1 (gemini, never again)
-- **times the user provided their sudo password unprompted**: at least 3
+- **times the user provided credentials unprompted**: at least 3
 - **custom OS kernels written**: 1 (RIP neuro era)
 
 ---
