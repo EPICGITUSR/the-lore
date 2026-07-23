@@ -101,6 +101,9 @@ these games have been through multiple bug-fixing sessions involving:
 - Screen trail artifacts from missing `screen.fill()` calls
 - A win screen that never appeared because the round-transition logic was broken
 
+the gaster fight is available on itch.io: [sayorifan1.itch.io/gaster](https://sayorifan1.itch.io/gaster)
+it has three separate download zip files named with escalating intensity, a cover screenshot, and a legal disclaimer about international maritime law.
+
 ### chapter 5: the AI collaboration
 the user and the AI (opencode/big-pickle) worked together to build and fix all of this. the AI:
 - generated 81 cursor files from scratch using Python PIL when the original approach failed
