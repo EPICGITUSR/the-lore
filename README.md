@@ -140,6 +140,8 @@ everyday someone quits because of a terminal, will that be you?
 - **times the system almost got destroyed by AI**: 1 (gemini, never again)
 - **times the user provided credentials unprompted**: at least 3
 - **custom OS kernels written**: 1 (RIP neuro era)
+- **backtalk engine wrapped commands**: 25+
+- **quotes in the quote file**: 199
 
 ---
 
@@ -164,3 +166,13 @@ this repo exists because:
 *last updated: july 23, 2026*
 *current status: fully sayorified*
 *remaining unthemed layers: the kernel (for now)*
+
+---
+
+## deep lore (docs)
+
+- [the backtalk engine](docs/bashrc-chaos.md) — every command talks back to you
+- [the cursor generation saga](docs/cursor-saga.md) — 81 files of pain
+- [the crash hall of fame](docs/crash-hall-of-fame.md) — every bug we fixed (it was always the AI's fault)
+- [the setup guide](docs/setup-guide.md) — how to recreate this madness from scratch
+- [the quotes](quotes.txt) — 199 quotes. the soul of the system. don't read them all at once.

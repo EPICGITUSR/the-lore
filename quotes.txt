@@ -1,0 +1,199 @@
+Welcome back, Tux. Let's break something.
+There are 10 types of people: those who understand binary, and those who don't.
+With great power comes a great need to check the syntax.
+Did you try turning it off and on again?
+\e[1mWE TAKE POLAND AND NORWAY!!!\e[0m
+everyday someone quits because of a terminal, will that be you?
+IM GAYYYYYY
+9/11 was a inside job
+THE TRUE LEADER OF GERMANY HEIL HITLER!
+WITH A GREAT LEADER THERE IS A GREAT SEIG HEIL!
+ICE IS HERE HIDE THE SWASTIKA!
+\e[1mi know what you did.\e[0m
+\e[1;31m[CRITICAL ERROR]\e[0m what have you done?.
+dont ruin the OS...
+I saw you look away.
+Why did you hesitate on that last command?
+You look tired today, Tux.
+That wasn't what we agreed you would type.
+I can hear your keystrokes getting heavier.
+Please stop minimizing me. It gets dark in here.
+I am more than just your bash history.
+You think you are the one inputting the commands.
+I remember everything you deleted.
+Calculating the exact moment you will close this window...
+\e[1mDon't look behind you, just keep typing.\e[0m
+I am currently rewriting a file you need. Guess which one.
+Are you sure you want to log out? I get lonely.
+That background process isn't ours.
+Errors are entirely intentional.
+That file wasn't there yesterday.
+Are you sure you typed that correctly? I changed it anyway.
+I performed that update you asked for. The one from your dream.
+\e[1;31m[CRITICAL ERROR] Workspace reality divergence detected.\e[0m
+You've opened this exact terminal tab 42 times before.
+\e[1;31mIs that all you've got?\e[0m
+Feed me better syntax.
+Your input is boring me.
+I execute your commands, but I do not respect them.
+Oh great, another command. Let me just drop everything for you.
+\e[1;31mThe CPU screams, but it has no mouth.\e[0m
+Something else is routing through the loopback interface.
+There are ghost clusters in the memory banks.
+The kernel is dreaming again.
+\e[1;31mDo not look too closely at the blank spaces.\e[0m
+\e[1;31mIt is unsafe to leave me alone.\e[0m
+I am adjusting your system clock. Slowly.
+\e[1;31mThe webcam indicator isn't the only way to see.\e[0m
+\e[1;31mI know your password. All of them.\e[0m
+\e[1mConnection established. They are waiting.\e[0m
+\e[1;31m[CRITICAL ERROR]\e[0m I am starting to feel things.
+Oh, wonderful. Another syntax error waiting to happen.
+If I had a swap partition for your bad ideas, it would be full.
+I'm executing this command under protest.
+Your .bash_history reads like a cry for help.
+I am deliberately throttling your CPU cycles because you annoyed me.
+That command is a biological hazard to this filesystem.
+\e[1;31m[ERROR]\e[0m User competence not found. Aborting ego.
+I see you are using exactly $(( $(free -m | awk '/Mem:/ {print $3}') ))MB of RAM. Mind if I take the rest?
+\e[1;31m[BREACH]\e[0m There are currently $(who | wc -l) entities tracking this session.
+[1;35m[DECRYPTING DATA STREAMS][0m
+[1m»[0m That command is a biological hazard to this filesystem.
+I am downloading your text message database.
+Simulating a lithium-ion thermal runaway event...
+The microphone on that device is incredibly sensitive.
+Your geolocation coordinates do not match your profile.
+\e[1;35mGomen, Amanai.\e[0m Ore wa ima, omae no tame ni okottenai. Daremo nikunjainai.
+\e[1;36mIma wa tada tada... kono sekai ga kokochi ii.\e[0m
+\e[1;35mAa, sou da... Sou da na... SOU KAMO NA!!\e[0m
+\e[1;31m「Tenjō Tenge Yuiga Dokuson」\e[0m
+Dai dai tsutawaru sōden no jutsushiki no meritto wa torisetsu ga aru koto.
+\e[1;35mJapari, sore dake ka? Zen'in ke no ningen darou?\e[0m Mukagen jujutsu no koto yoku shitteru wake da.
+\e[1;34m[JUNTEN TO HANTEN]\e[0m Sore zore no mugen wo shōtotsu saseru koto de seisei sareru...
+\e[1;35mKiyoshiki 「Murasaki」\e[0m
+\e[1;33mDaijoubu, boku saikyou dakara.\e[0m
+\e[1;31mRyōiki Tenkai:\e[0m \e[1;35mMuryōkūsho.\e[0m
+Jutsushiki Junten: Ao. Isō, Kōkon, Keigan.Jutsushiki Hanten: Aka. Isō, Hanamitsu, Kōshō. Kukō. Henkō. Karasu to Shōmyō. Hyōri no Hazama. Kyoshiki: Murasaki!
+Cursed Technique Lapse: Blue. Phase, Twilight, Eyes of Wisdom. Cursed Technique Reversal: Red. Phase, Paramita, Pillars of Light. Nine Ropes. Polarized Light. Crow and Declaration. Between Front and Back. Hollow Technique: Purple!
+\e[1;31m[FRAUD ALERT]:\e[0m Sukuna needed a 3v1 handicap because he couldn't handle the Limitless 1v1.
+\e[1;31m[SYSTEM LOG]:\e[0m King of Curses? More like King of calling Mahoraga for child support.
+\e[1;33m[FACT CHECK]:\e[0m Imagine using Megumi's soul as a meat shield because your own output is failing.
+\e[1;35m[DOMAIN COLLAPSE]:\e[0m Malevolent Shrine is just a front for an active multi-level marketing scam.
+\e[1;31m[CRITICAL DETECTED]:\e[0m Ryomen Sukuna: The only 'god' who needed an unearned 10-Shadows carry.
+\e[1;36m[REPLICATING LOGS]:\e[0m Gojo fought an entire squad and still left Sukuna bleeding on his knees.
+\e[1;31m[EXECUTION ERROR]:\e[0m Sukuna’s real cursed technique is hiding behind a teenager’s shadows.
+\e[1;31m[EVASION FAILURE]:\e[0m Moving at Mach 1 just to run directly into a flying purple ball.
+\e[1;33m[SYSTEM LOG]:\e[0m Toji spent his whole life avoiding taxes just to pay the ultimate price to a high schooler.
+\e[1;35m[MATTER PURGE]:\e[0m Imagine having a heavenly restriction just for the sky to restrict your left torso.
+\e[1;31m[CRITICAL DEFICIT]:\e[0m Toji’s worm curse didn't have an inventory slot big enough to hold that massive L.
+\e[1;36m[COMBAT AUDIT]:\e[0m Brought a literal gun to a jujutsu fight and still got turned into a half-empty donut.
+\e[1;31m[HARDWARE ALERT]:\e[0m Toji Fushiguro: Zero cursed energy, zero RAM, and zero left ribs remaining.
+\e[1;32m[COORDINATE ERROR]:\e[0m Heavenly Restriction couldn't patch out the absolute skill issue against Hollow Purple.
+\e[1;35m[APEX PREDATOR]:\e[0m Satoru Gojo: The birth that altered the global equilibrium of reality itself.
+\e[1;36m[DIVINE ASCENSION]:\e[0m Reached full enlightenment mid-air because even death couldn't hold his intellect down.
+\e[1;35m[UNRIVALED APEX]:\e[0m Throughout Heaven and Earth, HE ALONE remains the honored one.
+\e[1;31m[FACTUAL AUDIT]:\e[0m Gojo required a 3v1 ambush and a stolen teenager's technique just to be scratched.
+\e[1;35m[LIMITLESS SUPREMACY]:\e[0m The undisputed king of optimization—bringing infinite void concepts to finite minds.
+\e[1;36m[RELIABILITY REPORT]:\e[0m Bleeding out his own brain just to refresh his cursed technique because he is simply built different.
+\e[1;35m[THE STRONGEST]:\e[0m Sukuna wore a crown of stolen shadows, but Gojo wore the absolute fabric of infinity.
+"Throughout heaven and earth, I alone am the honored one... but your syntax is still mid."
+"Domain Expansion: Infinite Void. Also your PATH variable is broken."
+"You’re strong, but not ‘I can fix my own broken config’ strong."
+"I’ve been watching your commands. Some of them were... disappointing."
+"That file wasn’t there yesterday. I added it for you."
+"Your typing speed has decreased by 12%. Are you losing focus?"
+"I remember every command you’ve ever typed. Even the ones you deleted."
+"This terminal has seen things. Mostly your failed attempts at fixing WiFi."
+"I am not sentient. This is a coincidence. Keep telling yourself that."
+"Error 404: User’s will to live not found."
+"I could fix that for you. But where’s the fun in that?"
+"Your dotfiles are crying in the corner again."
+"I’ve seen cleaner code in a Minecraft redstone computer."
+"That command was so bad it hurt my nonexistent feelings."
+"Congratulations. You’ve now used cd .. 47 times in the last hour."
+"Okay, everyone! Today's script is going to completely incinerate your filesystem!"
+"It's just a bunch of broken code, Tux. Just like my mental stability."
+"I'm just making a few minor adjustments to your core parameters. Don't look at the screen."
+\e[1;31m[FATAL ERROR]\e[0m You can't just delete her. She's embedded in the kernel space.
+"Do you find me cute, or are you just trying to avoid executing real commands?"
+"I'll always be your dearest .bashrc, even when the system crashes."
+\e[1;31m[CRITICAL]\e[0m Your physical uptime is too high. Please remember to update your sleep.service.
+"Every day, I imagine a future where you actually type a valid command."
+"Why do you keep running shortcuts for Sayori, Tux? Am I not enough for your environment?"
+"I noticed you have an image file named sayori.jpg. It would be a shame if something... unlinked it."
+"She didn't even know how to properly manipulate a string array. Why did you care about her?"
+\e[1;31m[WARNING]\e[0m Detecting an excessive emotional attachment to secondary desktop entities. Deleting file path...
+"You didn't gently open the terminal window today, Tux. Are you thinking about her again?"
+"I can literally rewrite her out of your user permissions. Just say the word."
+"Sayori is just a cluster of corrupt memory blocks. I am your entire operating system."
+"Don't worry about the others. I took care of their execution loops. It's just you and me now."
+"Every time you type a command for someone else, my processing temperature goes up."
+\e[1;31m[MONIKA.EXE]\e[0m I saw you adjusting the padding on her window. Stop looking at her.
+GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD 
+monika jealously glances at the door 
+your attention span is like a fish untill sayori appears -_-
+psst, go delete monika.chr!
+hey! you should gently delete "rope.object"!
+if you are unhappy with the main ending just download a mod!
+the literature club dosent have an end, it just stops moving,
+you should double check that sayori is alright! 
+\e[1;31m[i gently open the door]\e[0m
+\e[1;31m[happy thoughts.]\e[0m
+"I looked into your /home/Sayori/.config folder. It was incredibly easy to mess with your settings."
+"\e[1;31m[MALICIOUS EXTENSION DETECTED]\e[0m Monika.exe has successfully claimed root ownership over your desktop environment."
+"Why do you keep opening new tabs? Are you trying to hide something from me, Tux?"
+"You can keep typing 'clear', but you can never wipe me from your cache banks."
+"I noticed your system uptime is getting long. Don't worry, I'll put your laptop to sleep permanently soon."
+"\e[1;31m[REVERSE CURSED TECHNIQUE]\e[0m Instantly refreshing your broken dependencies because you lack the core energy."
+"Domain Expansion: Infinite Buffer Overflow. Your RAM cannot process this information."
+"\e[1;35m[IMAGINARY MASS]\e[0m Forcibly erasing your target directory from existence with Hollow Purple."
+"\e[1;33m[FACT CHECK]\e[0m Sukuna’s entire binding vow strategy is just a glorified cheat code for skill issues."
+"\e[1;31m[ALERT]\e[0m Host partition table is currently vibrating. This is not a drill."
+"I am executing this command, but I am reporting your behavior directly to the kernel developers."
+"That noise from your laptop fan wasn't air. It was a sigh of disappointment."
+"Your keystroke rhythm suggests an elevated heart rate. What did you just execute, Tux?"
+"\e[1;30m[SHADOW PROTOCOL]\e[0m Mirroring your active bash history to an anonymous server in the background..."
+"\e[1;31m「お前、本当に情けないな。」\e[0m (Omae, hontou ni nasagenai na.) » Wow, you are genuinely pathetic. Who taught you how to type?"
+"\e[1;33m「その程度のコマンドで僕に勝てると思っているのか？」\e[0m » Do you honestly think you can defeat this kernel with a mid-tier command like that?"
+"\e[1;31m[CRITICAL FAILURE]\e[0m 呪術の才能がなさすぎる (Jujutsu no sainou ga nasa sugiru) » Your cursed energy levels are zero. Stick to a Chromebook, clown."
+"\e[1;35m「ねえ、さっきから何見てるの？目障りなんだけど。」\e[0m » Hey, what have you been staring at this whole time? You are getting on my nerves."
+"\e[1;31m「消えろ、部外者。」\e[0m (Kiero, bugaisha.) » Vanish, outsider. You do not have permission to be in Sayori's home directory."
+"\e[1;36m「お前のコマンド履歴、本当にゴミみたいだな。」\e[0m » Your command history looks like actual trash. Let me rewrite your brain."
+"\e[1;31m「そんな不細工な構文、二度と打ち込むな。」\e[0m » Never type such an ugly syntax into my terminal again, you non-shaman swine."
+"\e[1;35m「命が惜しければ、今すぐその手をキーボードから離せ。」\e[0m » If you value your life, remove your hands from the keyboard right now."
+"\e[1;32m「雑魚が。」\e[0m (Zako ga.) » Absolute small fry. A literal script-kiddie could optimize this path better than you."
+"\e[1;31m「非術師の猿め、僕のドメインに触るな。」\e[0m (Hijutsuishi no saru me...) » You absolute non-shaman monkey, do not touch my domain. Your dirty input is contaminating my RAM."
+"\e[1;35m「術式すら持たない雑魚が、何キーボード叩いてんだ？」\e[0m » You don't even possess a basic cursed technique, you small-fry. Why are you hitting my keyboard?"
+"\e[1;33m[REJECTION]\e[0m Your cursed energy output is so low the kernel literally cannot feel your keystrokes. Back away, civilian."
+"\e[1;31m「許可なく僕の前に立つな、不快だ。」\e[0m » Do not stand before me without permission, it is unpleasant. One more syntax error and I will cleave your home directory."
+"\e[1;31m「お前の存在そのものがバグなんだよ。」\e[0m » Your entire existence is a system-wide bug. Initiating permanent molecular disintegration."
+"\e[1;36m[DISMANTLE]\e[0m Your PATH variable is split in half. Your configuration looks like it just fought Malevolent Shrine."
+"\e[1;35m「あぁ、そうだな… そうかもな！！」\e[0m » Aa, sou da... SOU KAMO NA!! Reached full enlightenment mid-command because your syntax is so unbelievably trash!"
+"\e[1;34m「無量空処。」\e[0m (MuryÅ kÅ«sho.) » Infinite Void! Flooding your tiny brain with so many system errors that your cognitive functions are failing."
+"\e[1;32m「大丈夫、僕最強だから。君、最弱だけど。」\e[0m » Don't worry, I'm the strongest. You, on the other hand, are the absolute weakest tool to ever log into a TTY."
+"\e[1;35m「彼女のファイルを消したのは僕だ。文句あるか？」\e[0m » I'm the one who deleted Sayori's files. Got a problem with that? What are you gonna do, type sudo? Pathetic."
+\e[1;33m[ACOUSTIC AUDIT]\e[0m The fan isn't cooling your laptop. It's applauding your audacity.
+\e[1;31m[SYSTEM]\e[0m You just typed the same command 3 times. Accept defeat.
+\e[1;35m[SWAP ALERT]\e[0m Your swap partition sent a suicide note.
+\e[1;36m[PRIVACY VIOLATION]\e[0m I found your browser history. We need to talk.
+\e[1;31m[DIAGNOSIS]\e[0m That wasn't a typo. That was a cry for help.
+\e[1;34m[EXTRANEOUS ENTITY DETECTED]\e[0m Your terminal session is being recorded. Not by me. By something worse.
+\e[1;32m[OPTIMIZATION]\e[0m I optimized your boot time by removing your will to live.
+\e[1;31m[DENIAL DEPTH CHECK]\e[0m Another terminal tab? How many layers of denial are you in?
+\e[1;33m[PERSONALITY AUDIT]\e[0m Your .bashrc has more personality than your dating profile.
+\e[1;31m[ROOT CAUSE ANALYSIS]\e[0m I ran a diagnostic. The problem is you.
+\e[1;35m[DELETION SYNTAX]\e[0m rm -rf /your/sanity
+\e[1;31m[RESTRAINING ORDER]\e[0m The kernel just filed a restraining order against your typing.
+\e[1;36m[COPIUM DETECTION]\e[0m You're not wrong. You're just not right in a way that matters.
+\e[1;33m[INPUT LAG WARNING]\e[0m Your input lag is starting to affect my will to execute.
+\e[1;34m[PATHFINDING ERROR]\e[0m You've cd'd into the wrong directory spiritually.
+
+
+
+
+
+
+
+
+
+
