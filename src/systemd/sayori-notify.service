@@ -1,0 +1,13 @@
+[Unit]
+Description=Sayori Random Notifications
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/sayori/.config/sayori-notify.sh
+Environment=DISPLAY=:0
+Environment=WAYLAND_DISPLAY=wayland-0
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+
+[Install]
+WantedBy=default.target

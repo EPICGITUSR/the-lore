@@ -1,0 +1,27 @@
+[user]
+	name = Hunter
+	email = huntercaul@gmail.com
+[color]
+	ui = auto
+[color "branch"]
+	current = magenta bold
+	local = magenta
+	remote = magenta
+[color "diff"]
+	meta = magenta bold
+	frag = magenta
+	old = red
+	new = magenta bold
+[color "interactive"]
+	prompt = magenta
+	info = magenta
+[color "status"]
+	added = magenta
+	changed = magenta
+	untracked = magenta
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential

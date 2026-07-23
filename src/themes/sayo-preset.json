@@ -1,0 +1,44 @@
+{
+    "name": "SAYO-PRESET",
+    "variables": {
+        "headerbar_bg_color": "#ffb7c5",
+        "headerbar_fg_color": "#000000",
+        "headerbar_border_color": "#7ba7e1",
+        "headerbar_backdrop_bg_color": "#e5c3c9",
+        "headerbar_backdrop_fg_color": "#5c5c5c",
+        "accent_color": "#ffb7c5",
+        "accent_bg_color": "#ffb7c5",
+        "accent_fg_color": "#000000",
+        "destructive_fg_color": "#000000",
+        "destructive_color": "#ffb7c5",
+        "destructive_bg_color": "#ffb7c5",
+        "success_color": "#ffb7c5",
+        "success_bg_color": "#ffb7c5",
+        "success_fg_color": "#000000",
+        "warning_color": "#ffb7c5",
+        "warning_bg_color": "#ffb7c5",
+        "warning_fg_color": "#000000",
+        "error_color": "#ffb7c5",
+        "error_bg_color": "#ffb7c5",
+        "error_fg_color": "#000000",
+        "window_bg_color": "#000000",
+        "window_fg_color": "#ffffff",
+        "headerbar_backdrop_color": "#ffb7c5"
+    },
+    "palette": {
+        "blue_": {},
+        "green_": {},
+        "yellow_": {},
+        "orange_": {},
+        "red_": {},
+        "purple_": {},
+        "brown_": {},
+        "light_": {},
+        "dark_": {}
+    },
+    "custom_css": {
+        "gtk4": "/* -------------------------------------------------------------------------- */\n/* LIBADWAITA CORE HEADER OVERRIDES (SAYORI PINK)                              */\n/* -------------------------------------------------------------------------- */\n\n\n/* Backdrop states when the window is clicked away/inactive */\n\n/* Optional: Forces underlying window body backgrounds to match theme highlights */\n",
+        "gtk3": ""
+    },
+    "plugins": {}
+}

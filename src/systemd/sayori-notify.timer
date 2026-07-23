@@ -1,0 +1,11 @@
+[Unit]
+Description=Sayori Random Notification Timer
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+RandomizedDelaySec=600
+Persistent=true
+
+[Install]
+WantedBy=timers.target

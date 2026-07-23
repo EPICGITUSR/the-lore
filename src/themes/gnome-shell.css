@@ -1,0 +1,74 @@
+#panel {
+    background-color: #FFB5C7; /* Your exact pink hex code */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Turns the text and icons dark gray so you can actually read them on the light pink */
+#panel .panel-button, 
+#panel .clock, 
+#panel .panel-button-text {
+    color: #2D2D2D !important;
+}
+
+/* Changes the background highlight when you hover over the clock/menus */
+#panel .panel-button:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+/* Sayori Pink lock screen */
+#lockDialogGroup {
+    background-color: #FFB5C7;
+    color: #2D2D2D;
+}
+
+/* Sayori Pink overview/workspace background */
+#overview {
+    background-color: rgba(255, 181, 199, 0.95);
+}
+
+/* Overview background */
+.overview-controls {
+    color: #2D2D2D;
+}
+
+/* Notification banner */
+notification-banner {
+    background-color: #FFB5C7;
+    color: #2D2D2D;
+    border-color: #C01C28;
+}
+
+/* Message list */
+.message-list-item {
+    background-color: #FFB5C7;
+    color: #2D2D2D;
+}
+
+/* Quick settings panel */
+.quick-settings {
+    background-color: #FFB5C7;
+    color: #2D2D2D;
+}
+
+/* Calendar/World Clocks popup */
+datemenu-calendar-button,
+.world-clocks-button,
+.weather-button {
+    background-color: #FFB5C7;
+    color: #2D2D2D;
+}
+
+/* Power/Volume sliders */
+.slider {
+    background-color: #e5c3c9;
+}
+
+/* App grid */
+.icon-grid {
+    color: #2D2D2D;
+}
+
+/* Dash/Dock */
+#dash {
+    background-color: rgba(255, 181, 199, 0.85);
+}

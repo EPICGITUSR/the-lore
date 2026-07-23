@@ -1,0 +1,57 @@
+## Sayori Pink & Blue Nano Config ##
+
+# General
+set autoindent
+set tabsize 4
+set tabstospaces
+set mouse
+set indicator
+set minibar
+set stateflags
+
+# Title bar
+set titlecolor bold,white,magenta
+set statuscolor bold,white,magenta
+set promptcolor bold,white,magenta
+set errorcolor bold,white,red
+set selectedcolor bold,white,cyan
+set keycolor bold,white,cyan
+
+# Syntax highlighting
+include /usr/share/nano/*.nanorc
+
+# Override syntax colors with pink/blue theme
+
+# Keywords (blue/purple)
+set keyword bold,cyan
+set keyword "^(if|else|elif|fi|for|while|do|done|case|esac|in|function|return|exit|echo|export|alias|source|sudo|apt|dnf|pacman|git|cd|ls|mkdir|rm|cp|mv|cat|grep|sed|awk|curl|wget|python|pip|npm|node|cargo|rust|java|gcc|make|cmake|docker|systemctl|journalctl|firewalld|nmcli|ssh|scp|rsync|chmod|chown|kill|ps|top|htop|df|du|mount|umount|tar|zip|unzip|nano|vim|code|flatpak|snap|brew|cargo|rustup|go|ruby|perl|lua|php|swift|kotlin|scala|haskell|elixir|clojure|erlang|julia|r|matlab|sage|gnuplot|octave|scilab|maxima|yacas|pari|pARI|sage)$"
+
+# Strings (pink)
+set strings bold,red
+
+# Comments (dim blue)
+set comment bold,blue
+
+# Numbers (magenta)
+set number bold,magenta
+
+# Function names (bright cyan)
+set function bold,brightcyan
+
+# Operators (bright magenta)
+set operator bold,magenta
+
+# Brackets (bright blue)
+set bracket bold,brightblue
+
+# Preprocessor (bright red)
+set preproc bold,brightred
+
+# Statements (bright cyan)
+set statement bold,brightcyan
+
+# Types (bright magenta)
+set type bold,brightmagenta
+
+# Constants (bright yellow on pink bg... just bright yellow)
+set constant bold,yellow

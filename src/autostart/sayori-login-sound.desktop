@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Sayori Login Sound
+Exec=bash -c 'sleep 2 && paplay /home/sayori/.local/share/sounds/__custom/login-sound.oga'
+X-GNOME-Autostart-enabled=true
+Comment=Play Sayori's welcome sound on login

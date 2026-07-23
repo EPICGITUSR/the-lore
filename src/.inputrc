@@ -1,0 +1,12 @@
+set colored-stats on
+set colored-completion-prefix on
+set completion-ignore-case on
+set mark-symlinked-directories on
+set show-all-if-ambiguous on
+set visible-stats on
+
+# Tab completion colors - Sayori pink/blue
+set input-color none
+set text-color none
+set completion-color (bold,magenta)
+set filename-color (bold,cyan)

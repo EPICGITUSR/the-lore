@@ -1,0 +1,41 @@
+{
+    "$schema": "https://github.com",
+    "logo": {
+        "source": "~/.config/fastfetch/sayori.txt",
+        "type": "auto",
+        "position": "top",
+        "color": {
+            "1": "light_magenta"
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        {
+            "type": "os",
+            "format": "SAYORI 44"
+        },
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "de",
+        "wm",
+        "terminal",
+        {
+            "type": "cpu",
+            "format": "{1} @ INFINFINITY9"
+        },
+        "gpu",
+        {
+            "type": "memory",
+            "format": "0 / 0GB"
+        },
+        {
+            "type": "disk",
+            "format": "SATAN IS INSIDE THIS DISK"
+        },
+        "break",
+        "colors"
+    ]
+}
