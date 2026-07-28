@@ -57,7 +57,7 @@ at some point, sayori became the obsession. the user decided to theme their ENTI
 | layer | what | how |
 |-------|------|-----|
 | **boot** | Plymouth splash screen | Custom animated theme at `/usr/share/plymouth/themes/sayori-boot/` |
-| **GRUB** | Boot menu | Full theme at `/boot/grub/themes/sayori/` — pink menu items, custom background, "SAYORI 44" title |
+| **GRUB** | Boot menu | Full theme at `/boot/grub/themes/sayori/` — pink menu items, custom background, "©2026 SAYORI 44™" title |
 | **login** | GDM login screen | Replaced fedora logo with sayori image |
 | **lock screen** | GNOME lock screen | Pink `#FFB5C7` background in shell CSS |
 | **desktop** | Wallpaper + icons | Sayori wallpaper, all .desktop icons replaced |
@@ -77,7 +77,7 @@ at some point, sayori became the obsession. the user decided to theme their ENTI
 | **geeqie** | Image viewer | Pink OSD overlay |
 | **systemd** | Background notifications | Timer sends random Sayori messages every ~30 min |
 | **bash** | Shell config | Chaos aliases, Sayori quotes, custom backtalk engine |
-| **fastfetch** | System info | "SAYORI 44" branding with custom ASCII art |
+| **fastfetch** | System info | "©2026 SAYORI 44™" branding with custom ASCII art |
 | **desktop comments** | ~25 app descriptions | All rewritten to be Sayori-themed |
 | **logout** | Terminal exit | "Goodbye! Don't open the door tomorrow~" |
 
@@ -179,3 +179,4 @@ this repo exists because:
 - [the crash hall of fame](docs/crash-hall-of-fame.md) — every bug we fixed (it was always the AI's fault)
 - [the setup guide](docs/setup-guide.md) — how to recreate this madness from scratch
 - [the quotes](quotes.txt) — 199 quotes. the soul of the system. don't read them all at once.
+- [the funeral directives](docs/funeral-directives.md) — LEGAL DOCUMENT. sayori pink funeral only. no exceptions. this is non-negotiable.

@@ -204,7 +204,7 @@ the backtalk engine. 25+ wrapped commands. context-aware messages for dnf, adb, 
 ~/.config/fastfetch/sayori.txt
 ```
 
-"SAYORI 44" branding with custom ASCII art.
+"©2026 SAYORI 44™" branding with custom ASCII art.
 
 ## layer 21: desktop comments
 
