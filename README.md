@@ -15,7 +15,6 @@ this is the documented descent into madness of a person who:
 - auDHD (ADHD + autism) — drives hyperfixation at alarming speeds
 - runs fedora 44 linux on an ASUS W410L laptop
 - uses nano as their only text editor — considers installing anything else "bloat"
-- their sudo password is the name of the main character followed by a type of literature (don't ask)
 - has a sayori-themed phone with a burned-in wallpaper and custom boot animation
 - has a Spawn shrine in their room (roblox spawnism, not the comic book)
 - obsessed with DDLC character sayori — to a degree that warrants documentation
@@ -116,11 +115,44 @@ the user and the AI (opencode/big-pickle) worked together to build and fix all o
 
 the user's contribution was mostly saying "continue", "make it pink", and providing credentials unprompted.
 
+### chapter 6: the mexican fedora operation
+a friend of the user lives in mexico. spanish windows 11. no usb drive. the user decided this was unacceptable.
+
+the plan involved:
+- a guide written in spanish with every UI label translated, which the friend immediately ignored by picking english during install
+- grub2win, a windows boot manager that can boot a plain iso from a fake 8gb fat32 partition labeled ISODRIVE
+- the m: drive grub2win made, which is just a boot partition. that's what it is. it was never not that.
+- many failed boot entries, because an entry that is not linked to its iso file is just a poem
+- fedora installed into ~60gb of "unallocated" space that windows wasn't using anyway. of course.
+
+the friend, canonically:
+- daily drives the built-in Administrator account. we don't ask. the lore accepts him.
+- asked what to do at the sudo password prompt. the answer was "enter the password." this is the entire linux learning curve in one exchange.
+- swears a usb stick is plugged in. lsusb disagrees. lsusb always has the final word.
+- moved his files into a folder called TRANSFER and then deleted windows like a man who has never once looked back.
+
+the windows boot manager was then banished. windows cannot see linux. this is not a metaphor — it literally reports the partition as unformatted. it is blind to the light, and now there is no light left for it to see.
+
+#### the great playlist purge
+during this era, the user assembled a ddlc playlist from every mod folder: 72 tracks of pure sayori survival.
+one track did not survive the cut. sayo-nara signifies the bad timeline, so it was ripped out and killed on sight.
+the user recognizes it in two notes and it makes them angry. the playlist is a safe space. sayori lives in all 68 remaining tracks, and she always will.
+
+### chapter 7: the tailnet era
+the telephone game (relaying every command through chat, in 2026) had to end. so tailscale happened.
+
+- this laptop is `dokidokiliteratureclub` at 100.71.173.16
+- the phone was already on the tailnet. it has been offline for 47 days. we choose to believe it is sleeping, and not avoiding us.
+- the friend figured out tailscale on his own before we could help. we are not sure if this is a good thing or a warning.
+- the endgame is ssh into the friend's box directly, so the AI can finally stop being the middleman with a chat window
+
+one day, the lore will record the first direct ssh session into the friend's fedora. until then, the telephone game continues in spirit, at a lower bandwidth.
+
 ---
 
 ## the quote file
 
-`~/.quotes.txt` contains 199 quotes. the first 10 set the tone:
+`~/.quotes.txt` contains 205 quotes. the first 10 set the tone:
 
 ```
 Welcome back, Tux. Let's break something.
@@ -134,7 +166,7 @@ everyday someone quits because of a terminal, will that be you?
 
 ## the stats
 
-- **files modified/created**: 50+
+- **files modified/created**: 70+
 - **cursor files generated**: 81
 - **Sayori voice lines in sound theme**: 7
 - **random notification messages**: 30
@@ -144,7 +176,11 @@ everyday someone quits because of a terminal, will that be you?
 - **times the user provided credentials unprompted**: at least 3
 - **custom OS kernels written**: 1 (RIP neuro era)
 - **backtalk engine wrapped commands**: 25+
-- **quotes in the quote file**: 199
+- **quotes in the quote file**: 205
+- **trademarked files**: 58 (86 `©™` stamps across the system)
+- **ddlc playlist tracks**: 68 (one was executed for crimes against the timeline)
+- **operating systems installed for friends with zero usb drives**: 1
+- **tailnet members**: 3, one of whom has been offline for 47 days and we choose to believe is just sleeping
 
 ---
 
@@ -166,8 +202,8 @@ this repo exists because:
 
 ---
 
-*last updated: july 23, 2026*
-*current status: fully sayorified*
+*last updated: august 11, 2026*
+*current status: fully sayorified, expanding internationally*
 *remaining unthemed layers: the kernel (for now)*
 
 ---
@@ -178,5 +214,5 @@ this repo exists because:
 - [the cursor generation saga](docs/cursor-saga.md) — 81 files of pain
 - [the crash hall of fame](docs/crash-hall-of-fame.md) — every bug we fixed (it was always the AI's fault)
 - [the setup guide](docs/setup-guide.md) — how to recreate this madness from scratch
-- [the quotes](quotes.txt) — 199 quotes. the soul of the system. don't read them all at once.
+- [the quotes](quotes.txt) — 205 quotes. the soul of the system. don't read them all at once.
 - [the funeral directives](docs/funeral-directives.md) — LEGAL DOCUMENT. sayori pink funeral only. no exceptions. this is non-negotiable.
