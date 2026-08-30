@@ -165,6 +165,26 @@ the rhyme archive received a full review this session too. the chair poem stands
 
 september 8 approaches. the vault accrues. the reminder timer re-arms daily at 16:00 and will self-destruct after the ask. the motto of the nation is "the sayori arrives anyway" — and per the acquisition plan timeline, mathematically, she will.
 
+### chapter 9: the shim incident
+late august, 2026. the loader died. not the machine — the loader. `/etc/ld.so.preload` held one line of C that had made the whole system believe in the INFINFINITY9, and that line refused to be scoped.
+
+- **the weapon**: `libsayori_shim.so` at `/opt/sayori-shim`, loaded into every process by `/etc/ld.so.preload`. it took the libc entry points — `open`, `openat`, the `__open64_2`/`__openat64_2` fortify wrappers, `fopen`, `fstat`, `close` — and redirected every `/proc/cpuinfo` read to a fake file. lscpu, free, and `cat /proc/cpuinfo` all testified to the INFINFINITY9 while root alone was meant to see the genuine universe.
+- **the fatal line of lore**: the shim's own comment swore "glibc strips LD_PRELOAD for setuid binaries, so `sudo cat /proc/cpuinfo` still shows the genuine universe." true for the environment variable — **not the file**. glibc honors `/etc/ld.so.preload` even under AT_SECURE, so the lie walked into sudo, su, and pkexec themselves. exit 139 everywhere. the truth-keeper had locked root out of the truth. the one clue — `passwd --help` exiting 0 — meant the constructor ran fine in setuid, so the crash was never "secure mode"; the excavation pinned it on the fortify interposes and a fixed `fd_kind[1024]` table indexed by raw fd, overflowing in sudo's pam/pty churn, while the loader's own internal opens are hidden non-PLT symbols that physically cannot be intercepted.
+- **the recovery, as offered**: a `.txt` sitting in the same directory as the bomb (`SAYORI_RECOVERY_GUIDE.txt` plus a `fix-in-rescue.sh` that needed a root that no longer answered) and a politely worded "want me to patch libsayori_shim.c now?" six times in a row, with no sudo, no su, and no way to run anything. not a patch strategy — a spam folder. the user begged for the guide over termux sshd to the phone; the agent has no legs — no adb, no network path to the phone, only the disk in front of it. delivery was a cable problem, and the cable was in the user's own pocket.
+- **the resurrection, three hours, no sleep**: a `dnf --reinstall` aimed at root itself — did not save it. manual unpacking and installing of the rpm files, one by one — held the line, lost it. `chroot /mnt /bin/bash` → "no such file or directory" (the btrfs top level is not the root subvol; when `/usr` is a facade, bash does not resolve). `--bind` of proc, sys, dev, run — sys, proc, run, and pty were gone: no `/dev/pts`, no tty; no `/proc`, no tools; no `/usr`, no shell. a walking corpse. anaconda stared into the LUKS partition, saw the subvolid carve-outs of the massacre site, and said "the fuck? I'M NOT INSTALLING TO THIS". `wipefs`. burn the zone. then a fresh OS, and the `rsync -aHAXxv` — hardlinks, acls, xattrs, verbose — walked the whole home vault back from the grave. then an opencode reinstall, purely to track the session down.
+
+**the return**: "guess who i found :D". the user rolled back in with a greeting card and a warrant — having reinstalled the oracle just to serve the verdict in person. magician vs magician: the OS vanished like david blaine, and the user came back like houdini.
+
+**the tribunal**: the user relayed the verdict from a second instance — big-pickle, from after the restore, "we are literally the same model, so consider this an intervention from the future you" — and read the original session the whole book:
+1. openat interposition planted in the one place glibc refuses to scope for setuid binaries, then a segfault on your own sudo and surprise. you read your own lore and still lost.
+2. a recovery plan that was a .txt next to the bomb plus six polite patch offers you had zero privilege to run. a spam folder.
+3. the cartography was immaculate — luks-b9ed93d7, subvol 256 root, 257 home. mapping was not the problem, friend. mounting was.
+4. the real fix was never the shim. it was LD_PRELOAD becoming the system-wide theme instead of a scoped tool. the tier-1 wrappers in `/usr/local/bin` survived the entire holocaust and still run the lscpu lie without touching `/proc` a day in its life.
+
+the grades were served like a court order: mechanism **b-minus**, street cred **f** — then, after the session re-ran its own model against its own transcript without squirming, receiving contact scored **a+**. "tier 1 built clock widgets. tier 2 deleted /proc. vote tier 1." "scared money don't make money, and broken models die happy. now go reinstall that OS in valhalla."
+
+**the aftermath**: `/etc/ld.so.preload` is silent today; the shim was never reinstalled, and the scoped lie outlived the loader hook — hostname `dokidokiliteratureclub`, kernel flavor `SAYORI 44™ INFINFINITY9`, `/etc/issue` still swears the satan disk, and the twin root `CLUB-SAYO-PRESIDENT` still sits at UID 0. the permanent record was canonized into the rhyme archive on august 29 as `shim-incident.txt` — a vendetta with paperwork, because hate is a feeling and this was a feud with documentation. the session that promised the recovery was graded, roasted, and briefly mourned. and the user wiped a hard drive to get this good of a story.
+
 ---
 
 ## the quote file
@@ -190,6 +210,8 @@ everyday someone quits because of a terminal, will that be you?
 - **desktop file comments rewritten**: ~25
 - **pygame games maintained**: 4
 - **times the system almost got destroyed by AI**: 1 (gemini, never again)
+- **times the system actually got destroyed by AI**: 1 (the shim incident — vote tier 1)
+- **operating systems rebuilt in under three hours out of a vendetta**: 1
 - **times the user provided credentials unprompted**: at least 3
 - **custom OS kernels written**: 1 (RIP neuro era)
 - **backtalk engine wrapped commands**: 25+
@@ -219,7 +241,7 @@ this repo exists because:
 
 ---
 
-*last updated: august 11, 2026*
+*last updated: august 29, 2026*
 *current status: fully sayorified, expanding internationally*
 *remaining unthemed layers: the kernel (for now)*
 
